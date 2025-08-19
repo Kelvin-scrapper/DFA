@@ -1,0 +1,22 @@
+# DFA Market Statistics Pipeline Dependencies
+# Web scraping and automation
+selenium>=4.15.0
+
+# Fix for undetected-chromedriver compatibility with Python 3.12+
+setuptools>=65.0.0
+undetected-chromedriver>=3.5.4
+
+# Data processing and analysis
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0
+
+# HTTP requests
+requests>=2.31.0
+
+# Optional: For better logging and progress tracking
+tqdm>=4.66.0
+
+# Development and testing (optional)
+pytest>=7.4.0
+pytest-cov>=4.1.0

@@ -1,0 +1,195 @@
+2025-08-19 11:05:24,660 - INFO - Scanning directory: C:\Users\Execo Training\Desktop\DFA
+2025-08-19 11:05:24,793 - INFO - Found 2 files to process
+2025-08-19 11:05:24,793 - INFO -   1. markedsstatistik-juli-2025-endelig.xlsx (2025-08-19)
+2025-08-19 11:05:24,794 - INFO -   2. markedsstatistik-juli-2025-endelig.xlsx (2025-08-19)
+2025-08-19 11:05:24,795 - INFO - Scanning directory: C:\Users\Execo Training\Desktop\DFA
+2025-08-19 11:05:24,889 - INFO - Found 2 files to process
+2025-08-19 11:05:24,890 - INFO -   1. markedsstatistik-juli-2025-endelig.xlsx (2025-08-19)
+2025-08-19 11:05:24,891 - INFO -   2. markedsstatistik-juli-2025-endelig.xlsx (2025-08-19)
+2025-08-19 11:05:24,891 - INFO - Processing 2 files...
+2025-08-19 11:05:24,892 - INFO - Processing file 1/2: markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 11:05:24,892 - INFO - Processing: markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 11:05:25,743 - INFO - Generated DATA file: output_dfa\DFA_markedsstatistik-juli-2025-endelig_DATA_20250819.xlsx
+2025-08-19 11:05:25,780 - INFO - Generated METADATA file: output_dfa\DFA_markedsstatistik-juli-2025-endelig_META_20250819.xlsx
+2025-08-19 11:05:25,783 - INFO - Created ZIP archive: output_dfa\DFA_markedsstatistik-juli-2025-endelig_20250819.zip
+2025-08-19 11:05:25,783 - INFO - Successfully processed markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 11:05:25,783 - INFO - Processing file 2/2: markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 11:05:25,784 - INFO - Processing: markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 11:05:26,091 - INFO - Generated DATA file: output_dfa\DFA_markedsstatistik-juli-2025-endelig_DATA_20250819.xlsx
+2025-08-19 11:05:26,139 - INFO - Generated METADATA file: output_dfa\DFA_markedsstatistik-juli-2025-endelig_META_20250819.xlsx
+2025-08-19 11:05:26,141 - INFO - Created ZIP archive: output_dfa\DFA_markedsstatistik-juli-2025-endelig_20250819.zip
+2025-08-19 11:05:26,142 - INFO - Successfully processed markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 11:06:52,953 - INFO - Scanning directory: C:\Users\Execo Training\Desktop\DFA
+2025-08-19 11:06:53,032 - INFO - Found 1 files to process
+2025-08-19 11:06:53,033 - INFO -   1. markedsstatistik-juli-2025-endelig.xlsx (2025-08-19)
+2025-08-19 11:06:53,034 - INFO - Scanning directory: C:\Users\Execo Training\Desktop\DFA
+2025-08-19 11:06:53,119 - INFO - Found 1 files to process
+2025-08-19 11:06:53,119 - INFO -   1. markedsstatistik-juli-2025-endelig.xlsx (2025-08-19)
+2025-08-19 11:06:53,120 - INFO - Processing 1 files...
+2025-08-19 11:06:53,120 - INFO - Processing file 1/1: markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 11:06:53,120 - INFO - Processing: markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 11:06:53,651 - INFO - Generated DATA file: output_dfa\DFA_markedsstatistik-juli-2025-endelig_DATA_20250819.xlsx
+2025-08-19 11:06:53,688 - INFO - Generated METADATA file: output_dfa\DFA_markedsstatistik-juli-2025-endelig_META_20250819.xlsx
+2025-08-19 11:06:53,690 - INFO - Created ZIP archive: output_dfa\DFA_markedsstatistik-juli-2025-endelig_20250819.zip
+2025-08-19 11:06:53,690 - INFO - Successfully processed markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 11:16:45,751 - INFO - Scanning directory: C:\Users\Execo Training\Desktop\DFA
+2025-08-19 11:16:45,830 - INFO - Found 1 files to process
+2025-08-19 11:16:45,830 - INFO -   1. markedsstatistik-juli-2025-endelig.xlsx (2025-08-19)
+2025-08-19 11:16:45,831 - INFO - Scanning directory: C:\Users\Execo Training\Desktop\DFA
+2025-08-19 11:16:45,918 - INFO - Found 1 files to process
+2025-08-19 11:16:45,919 - INFO -   1. markedsstatistik-juli-2025-endelig.xlsx (2025-08-19)
+2025-08-19 11:16:45,921 - INFO - Processing 1 files...
+2025-08-19 11:16:45,922 - INFO - Processing file 1/1: markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 11:16:45,923 - INFO - Processing: markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 11:16:46,378 - INFO - Read sheets: Formue((48, 38)), Nettokøb((48, 39))
+2025-08-19 11:16:46,379 - INFO - Extracting assets data from Formue sheet
+2025-08-19 11:16:46,379 - INFO - Found month positions: {'januar': 25, 'februar': 26, 'marts': 27, 'april': 28, 'maj': 29, 'juni': 30, 'juli': 31, 'august': 32, 'september': 33, 'oktober': 34, 'november': 35, 'december': 37}
+2025-08-19 11:16:46,379 - INFO - Column positions - Brutto: 30, 31
+2025-08-19 11:16:46,380 - INFO - Column positions - Netto: 48, 49
+2025-08-19 11:16:46,383 - INFO - Extracted 86 assets timeseries
+2025-08-19 11:16:46,383 - INFO - Extracting purchases data from Nettokøb sheet
+2025-08-19 11:16:46,384 - WARNING - Not enough month columns found in purchases sheet
+2025-08-19 11:16:46,384 - INFO - Extracted 86 timeseries with data
+2025-08-19 11:16:46,385 - INFO - Generating files with 86 timeseries and 2 periods
+2025-08-19 11:16:46,459 - INFO - Generated DATA file: output_dfa\DFA_markedsstatistik-juli-2025-endelig_DATA_20250819.xlsx
+2025-08-19 11:16:46,459 - INFO - Sample data row: 2025-06 has 43/86 non-empty values
+2025-08-19 11:16:46,486 - INFO - Generated METADATA file: output_dfa\DFA_markedsstatistik-juli-2025-endelig_META_20250819.xlsx
+2025-08-19 11:16:46,489 - INFO - Created ZIP archive: output_dfa\DFA_markedsstatistik-juli-2025-endelig_20250819.zip
+2025-08-19 11:16:46,489 - INFO - Successfully processed markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 11:42:29,411 - INFO - Scanning directory: C:\Users\Execo Training\Desktop\DFA
+2025-08-19 11:42:29,487 - INFO - Found 1 files to process
+2025-08-19 11:42:29,487 - INFO -   1. markedsstatistik-juli-2025-endelig.xlsx (2025-08-19)
+2025-08-19 11:42:29,488 - INFO - Scanning directory: C:\Users\Execo Training\Desktop\DFA
+2025-08-19 11:42:29,570 - INFO - Found 1 files to process
+2025-08-19 11:42:29,570 - INFO -   1. markedsstatistik-juli-2025-endelig.xlsx (2025-08-19)
+2025-08-19 11:42:29,570 - INFO - Processing 1 files...
+2025-08-19 11:42:29,570 - INFO - Processing file 1/1: markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 11:42:29,570 - INFO - Processing: markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 11:42:29,571 - INFO - Extracting data for: 2025-06 -> 2025-07
+2025-08-19 11:42:30,169 - INFO - Read sheets: Formue((48, 38)), Nettokøb((48, 39))
+2025-08-19 11:42:30,169 - INFO - Extracting assets data with CORRECTED column logic
+2025-08-19 11:42:30,170 - INFO - CORRECTED Assets columns:
+2025-08-19 11:42:30,170 - INFO -   Brutto: juni=12, juli=13
+2025-08-19 11:42:30,170 - INFO -   Netto: juni=30, juli=31
+2025-08-19 11:42:30,176 - INFO - Processed 43 asset categories, created 86 timeseries
+2025-08-19 11:42:30,176 - INFO - Extracting purchases data with CORRECTED column logic
+2025-08-19 11:42:30,177 - INFO - CORRECTED Purchases columns:
+2025-08-19 11:42:30,177 - INFO -   Brutto: juni=12, juli=13
+2025-08-19 11:42:30,177 - INFO -   Netto: juni=31, juli=32
+2025-08-19 11:42:30,185 - INFO - Processed 43 purchase categories, created 86 timeseries
+2025-08-19 11:42:30,186 - INFO - Extracted 86 assets + 86 purchases = 172 total timeseries
+2025-08-19 11:42:30,186 - INFO - Generating files with 172 timeseries and 2 periods
+2025-08-19 11:42:30,290 - INFO - Generated DATA file: output_dfa\DFA_markedsstatistik-juli-2025-endelig_DATA_20250819.xlsx
+2025-08-19 11:42:30,290 - INFO - Sample data verification: 2025-06 has 172/172 non-empty values
+2025-08-19 11:42:30,290 - INFO - First few values: ['66.5586376', '38650.9184', '14978.9600', '42163.3574', '56642.3828']
+2025-08-19 11:42:30,328 - INFO - Generated METADATA file: output_dfa\DFA_markedsstatistik-juli-2025-endelig_META_20250819.xlsx
+2025-08-19 11:42:30,331 - INFO - Created ZIP archive: output_dfa\DFA_markedsstatistik-juli-2025-endelig_20250819.zip
+2025-08-19 11:42:30,332 - INFO - Successfully processed markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 11:53:34,880 - INFO - Scanning directory: C:\Users\Execo Training\Desktop\DFA
+2025-08-19 11:53:34,956 - INFO - Found 1 files to process
+2025-08-19 11:53:34,956 - INFO -   1. markedsstatistik-juli-2025-endelig.xlsx (2025-08-19)
+2025-08-19 11:53:34,957 - INFO - Scanning directory: C:\Users\Execo Training\Desktop\DFA
+2025-08-19 11:53:35,036 - INFO - Found 1 files to process
+2025-08-19 11:53:35,036 - INFO -   1. markedsstatistik-juli-2025-endelig.xlsx (2025-08-19)
+2025-08-19 11:53:35,037 - INFO - Processing 1 files...
+2025-08-19 11:53:35,037 - INFO - Processing file 1/1: markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 11:53:35,037 - INFO - Processing: markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 11:53:35,037 - INFO - Extracting data for: 2025-06 -> 2025-07
+2025-08-19 11:53:35,571 - INFO - Read sheets: Formue((48, 38)), Nettokøb((48, 39))
+2025-08-19 11:53:35,571 - INFO - Extracting assets data
+2025-08-19 11:53:35,572 - INFO - Assets columns - Brutto: 12,13 | Netto: 30,31
+2025-08-19 11:53:35,579 - INFO - Extracted 86 assets timeseries
+2025-08-19 11:53:35,579 - INFO - Extracting purchases data
+2025-08-19 11:53:35,580 - INFO - Purchases columns - Brutto: 12,13 | Netto: 31,32
+2025-08-19 11:53:35,587 - INFO - Extracted 86 purchases timeseries
+2025-08-19 11:53:35,587 - INFO - Extracted 86 assets + 86 purchases = 172 total timeseries
+2025-08-19 11:53:35,588 - INFO - Generating files with 178 timeseries in correct order
+2025-08-19 11:53:35,694 - INFO - Generated ordered DATA file: output_dfa\DFA_markedsstatistik-juli-2025-endelig_DATA_20250819.xlsx
+2025-08-19 11:53:35,694 - INFO - Verification: 2025-06 has 172/178 non-empty values
+2025-08-19 11:53:35,734 - INFO - Generated ordered METADATA file: output_dfa\DFA_markedsstatistik-juli-2025-endelig_META_20250819.xlsx
+2025-08-19 11:53:35,736 - INFO - Created ZIP archive: output_dfa\DFA_markedsstatistik-juli-2025-endelig_20250819.zip
+2025-08-19 11:53:35,736 - INFO - Successfully processed markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 12:03:56,703 - INFO - ============================================================
+2025-08-19 12:03:56,714 - INFO - ============================================================
+2025-08-19 12:03:56,714 - INFO - Download directory: C:\Users\Execo Training\Desktop\DFA\dfa_downloads
+2025-08-19 12:03:56,714 - INFO - Output directory: C:\Users\Execo Training\Desktop\DFA\output_dfa
+2025-08-19 12:03:56,715 - INFO - Max files to process: 1
+2025-08-19 12:03:56,723 - INFO - ----------------------------------------
+2025-08-19 12:03:56,723 - INFO - Files in download directory before: 0
+2025-08-19 12:04:29,015 - INFO - ----------------------------------------
+2025-08-19 12:04:29,016 - INFO - Scanning directory: C:\Users\Execo Training\Desktop\DFA\dfa_downloads
+2025-08-19 12:04:29,017 - INFO - Found 1 files to process
+2025-08-19 12:04:29,020 - INFO -   1. markedsstatistik-juli-2025-endelig.xlsx (2025-08-19)
+2025-08-19 12:04:29,021 - INFO - Processing 1 files...
+2025-08-19 12:04:29,022 - INFO - Processing file 1/1: markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 12:04:29,023 - INFO - Processing: markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 12:04:29,024 - INFO - Extracting data for: 2025-06 -> 2025-07
+2025-08-19 12:04:29,612 - INFO - Read sheets: Formue((48, 38)), Nettokøb((48, 39))
+2025-08-19 12:04:29,612 - INFO - Extracting assets data
+2025-08-19 12:04:29,612 - INFO - Assets columns - Brutto: 12,13 | Netto: 30,31
+2025-08-19 12:04:29,618 - INFO - Extracted 86 assets timeseries
+2025-08-19 12:04:29,618 - INFO - Extracting purchases data
+2025-08-19 12:04:29,618 - INFO - Purchases columns - Brutto: 12,13 | Netto: 31,32
+2025-08-19 12:04:29,625 - INFO - Extracted 86 purchases timeseries
+2025-08-19 12:04:29,625 - INFO - Extracted 86 assets + 86 purchases = 172 total timeseries
+2025-08-19 12:04:29,626 - INFO - Generating files with 178 timeseries in correct order
+2025-08-19 12:04:29,683 - INFO - Generated ordered DATA file: output_dfa\DFA_markedsstatistik-juli-2025-endelig_DATA_20250819.xlsx
+2025-08-19 12:04:29,684 - INFO - Verification: 2025-06 has 172/178 non-empty values
+2025-08-19 12:04:29,722 - INFO - Generated ordered METADATA file: output_dfa\DFA_markedsstatistik-juli-2025-endelig_META_20250819.xlsx
+2025-08-19 12:04:29,727 - INFO - Created ZIP archive: output_dfa\DFA_markedsstatistik-juli-2025-endelig_20250819.zip
+2025-08-19 12:04:29,727 - INFO - Successfully processed markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 12:04:29,744 - INFO - ============================================================
+2025-08-19 12:04:29,749 - INFO - ------------------------------
+2025-08-19 12:04:29,749 - INFO - Status: SUCCESS
+2025-08-19 12:04:29,749 - INFO - Total Duration: 33.04 seconds
+2025-08-19 12:04:29,754 - INFO -    Duration: 32.24 seconds
+2025-08-19 12:04:29,754 - INFO -    New Files: 1
+2025-08-19 12:04:29,757 - INFO -    Duration: 0.71 seconds
+2025-08-19 12:04:29,758 - INFO -    Files Processed: 1/1
+2025-08-19 12:06:32,250 - INFO - ============================================================
+2025-08-19 12:06:32,254 - INFO - ============================================================
+2025-08-19 12:06:32,255 - INFO - Download directory: C:\Users\Execo Training\Desktop\DFA\dfa_downloads
+2025-08-19 12:06:32,255 - INFO - Output directory: C:\Users\Execo Training\Desktop\DFA\output_dfa
+2025-08-19 12:06:32,255 - INFO - Max files to process: 1
+2025-08-19 12:06:32,258 - INFO - ----------------------------------------
+2025-08-19 12:06:32,259 - INFO - Files in download directory before: 0
+2025-08-19 12:06:49,178 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001A768B9EFD0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/672aa07861206c32e75382f8dd76b753
+2025-08-19 12:06:53,276 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001A768B9FC50>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/672aa07861206c32e75382f8dd76b753
+2025-08-19 12:06:57,346 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001A768FF4180>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/672aa07861206c32e75382f8dd76b753
+2025-08-19 12:07:28,719 - INFO - ============================================================
+2025-08-19 12:07:28,724 - INFO - ============================================================
+2025-08-19 12:07:28,725 - INFO - Download directory: C:\Users\Execo Training\Desktop\DFA\dfa_downloads
+2025-08-19 12:07:28,725 - INFO - Output directory: C:\Users\Execo Training\Desktop\DFA\output_dfa
+2025-08-19 12:07:28,725 - INFO - Max files to process: 1
+2025-08-19 12:07:28,729 - INFO - ----------------------------------------
+2025-08-19 12:07:28,729 - INFO - Files in download directory before: 0
+2025-08-19 12:07:54,957 - INFO - ----------------------------------------
+2025-08-19 12:07:54,958 - INFO - Scanning directory: C:\Users\Execo Training\Desktop\DFA\dfa_downloads
+2025-08-19 12:07:54,959 - INFO - Found 1 files to process
+2025-08-19 12:07:54,960 - INFO -   1. markedsstatistik-juli-2025-endelig.xlsx (2025-08-19)
+2025-08-19 12:07:54,960 - INFO - Processing 1 files...
+2025-08-19 12:07:54,960 - INFO - Processing file 1/1: markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 12:07:54,960 - INFO - Processing: markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 12:07:54,961 - INFO - Extracting data for: 2025-06 -> 2025-07
+2025-08-19 12:07:55,363 - INFO - Read sheets: Formue((48, 38)), Nettokøb((48, 39))
+2025-08-19 12:07:55,363 - INFO - Extracting assets data
+2025-08-19 12:07:55,363 - INFO - Assets columns - Brutto: 12,13 | Netto: 30,31
+2025-08-19 12:07:55,369 - INFO - Extracted 86 assets timeseries
+2025-08-19 12:07:55,370 - INFO - Extracting purchases data
+2025-08-19 12:07:55,370 - INFO - Purchases columns - Brutto: 12,13 | Netto: 31,32
+2025-08-19 12:07:55,377 - INFO - Extracted 86 purchases timeseries
+2025-08-19 12:07:55,377 - INFO - Extracted 86 assets + 86 purchases = 172 total timeseries
+2025-08-19 12:07:55,378 - INFO - Generating files with 178 timeseries in correct order
+2025-08-19 12:07:55,429 - INFO - Generated ordered DATA file: output_dfa\DFA_markedsstatistik-juli-2025-endelig_DATA_20250819.xlsx
+2025-08-19 12:07:55,429 - INFO - Verification: 2025-06 has 172/178 non-empty values
+2025-08-19 12:07:55,465 - INFO - Generated ordered METADATA file: output_dfa\DFA_markedsstatistik-juli-2025-endelig_META_20250819.xlsx
+2025-08-19 12:07:55,467 - INFO - Created ZIP archive: output_dfa\DFA_markedsstatistik-juli-2025-endelig_20250819.zip
+2025-08-19 12:07:55,468 - INFO - Successfully processed markedsstatistik-juli-2025-endelig.xlsx
+2025-08-19 12:07:55,481 - INFO - ============================================================
+2025-08-19 12:07:55,484 - INFO - ------------------------------
+2025-08-19 12:07:55,484 - INFO - Status: SUCCESS
+2025-08-19 12:07:55,484 - INFO - Total Duration: 26.76 seconds
+2025-08-19 12:07:55,488 - INFO -    Duration: 26.22 seconds
+2025-08-19 12:07:55,488 - INFO -    New Files: 1
+2025-08-19 12:07:55,491 - INFO -    Duration: 0.51 seconds
+2025-08-19 12:07:55,491 - INFO -    Files Processed: 1/1
